@@ -1,0 +1,153 @@
+[
+    {
+        "img_id": "1",
+        "name": "CZ75-Auto | Victoria",
+        "max_float": 0.75,
+        "min_float": 0,
+        "grade": "covert",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 75.51
+    },
+    {
+        "img_id": "2",
+        "name": "P250 | Undertow",
+        "max_float": 0.20,
+        "min_float": 0,
+        "grade": "classified",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 27.84
+    },
+    {
+        "img_id": "3",
+        "name": "CZ75-Auto | The Fuschia Is Now",
+        "max_float": 0.40,
+        "min_float": 0,
+        "grade": "classified",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 18.00
+    },
+    {
+        "img_id": "4",
+        "name": "Desert Eagle | Heirloom",
+        "max_float": 0.80,
+        "min_float": 0,
+        "grade": "restricted",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 5.64
+    },
+    {
+        "img_id": "5",
+        "name": "Five-SeveN | Copper Galaxy",
+        "max_float": 0.20,
+        "min_float": 0,
+        "grade": "restricted",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 11.41
+    },
+    {
+        "img_id": "6",
+        "name": "Tec-9 | Titanium Bit",
+        "max_float": 0.20,
+        "min_float": 0,
+        "grade": "restricted",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 6.76
+    },
+    {
+        "img_id": "7",
+        "name": "CZ75-Auto | Tread Plate",
+        "max_float": 0.20,
+        "min_float": 0,
+        "grade": "restricted",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 3.64
+    },
+    {
+        "img_id": "8",
+        "name": "USP-S | Stainless",
+        "max_float": 0.80,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 5.45
+    },
+    {
+        "img_id": "9",
+        "name": "Glock-18 | Blue Fissure",
+        "max_float": 0.58,
+        "min_float": 0.06,
+        "grade": "milspec",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 1.82
+    },
+    {
+        "img_id": "10",
+        "name": "Dual Berettas | Panther",
+        "max_float": 0.58,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 1.37
+    },
+    {
+        "img_id": "11",
+        "name": "CZ75-Auto | Crimson Web",
+        "max_float": 0.80,
+        "min_float": 0.06,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 0.89
+    },
+    {
+        "img_id": "12",
+        "name": "P2000 | Red FragCam",
+        "max_float": 0.70,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 0.74
+    },
+    {
+        "type": "knife",
+        "ids": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65]
+    }
+]

@@ -1,0 +1,180 @@
+[
+    {
+        "img_id": "1",
+        "name": "M4A4 | X-Ray",
+        "max_float": 0.30,
+        "min_float": 0,
+        "grade": "covert",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 75.00
+    },
+    {
+        "img_id": "2",
+        "name": "Desert Eagle | Cobalt Disruption",
+        "max_float": 0.20,
+        "min_float": 0,
+        "grade": "classified",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 78.84
+    },
+    {
+        "img_id": "3",
+        "name": "AWP | Electric Hive",
+        "max_float": 0.40,
+        "min_float": 0,
+        "grade": "classified",
+        "pattern": true,
+        "specials": [{
+            "name": "Blue Hives",
+            "seeds": [[273,436,902,23,853]],
+            "mult": 3,
+            "decay": 0.75
+        },
+        {
+            "name": "Orange Hives",
+            "seeds": [[253,54,767,611,697]],
+            "mult": 3,
+            "decay": 0.75
+        }],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 35.85
+    },
+    {
+        "img_id": "4",
+        "name": "FAMAS | Afterimage",
+        "max_float": 0.40,
+        "min_float": 0.02,
+        "grade": "classified",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 23.72
+    },
+    {
+        "img_id": "5",
+        "name": "AK-47 | Blue Laminate",
+        "max_float": 0.40,
+        "min_float": 0.02,
+        "grade": "restricted",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 15.26
+    },
+    {
+        "img_id": "6",
+        "name": "P90 | Blind Spot",
+        "max_float": 0.50,
+        "min_float": 0,
+        "grade": "restricted",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 6.23
+    },
+    {
+        "img_id": "7",
+        "name": "Galil AR | Blue Titanium",
+        "max_float": 0.04,
+        "min_float": 0,
+        "grade": "restricted",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 4.88
+    },
+    {
+        "img_id": "8",
+        "name": "P250 | Steel Disruption",
+        "max_float": 0.20,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 2.01
+    },
+    {
+        "img_id": "9",
+        "name": "G3SG1 | Azure Zebra",
+        "max_float": 0.28,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 1.66
+    },
+    {
+        "img_id": "10",
+        "name": "Five-SeveN | Nightshade",
+        "max_float": 0.50,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [{
+            "name": "Heart",
+            "seeds": [[191,708]],
+            "mult": 3,
+            "decay": 0.75
+        },
+        {
+            "name": "Circle",
+            "seeds": [[644]],
+            "mult": 3,
+            "decay": 0.75
+        }],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 1.85
+    },
+    {
+        "img_id": "11",
+        "name": "Nova | Ghost Camo",
+        "max_float": 0.40,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 1.62
+    },
+    {
+        "img_id": "12",
+        "name": "PP-Bizon | Water Sigil",
+        "max_float": 0.50,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 1.62
+    },
+    {
+        "type": "knife",
+        "ids": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65]
+    }
+]

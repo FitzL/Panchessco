@@ -1,0 +1,6 @@
+﻿@Panchessco.Server_HostAddress = http://localhost:8080
+
+GET {{Panchessco.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

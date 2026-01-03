@@ -1,0 +1,125 @@
+[
+    {
+        "img_id": "1",
+        "name": "AWP | Lightning Strike",
+        "max_float": 0.08,
+        "min_float": 0,
+        "grade": "covert",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 628.32
+    },
+    {
+        "img_id": "2",
+        "name": "AK-47 | Case Hardened",
+        "max_float": 1,
+        "min_float": 0,
+        "grade": "classified",
+        "pattern": true,
+        "specials": [{
+            "name": "Blue Gem",
+            "seeds": [[661, 151, 955, 321, 387, 670, 179], [592, 4, 905, 13, 168], [555, 442, 978, 139, 828], [770, 648, 28, 575, 73]],
+            "mult": 200,
+            "decay": 50
+        }],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 179.14
+    },
+    {
+        "img_id": "3",
+        "name": "Desert Eagle | Hypnotic",
+        "max_float": 0.08,
+        "min_float": 0,
+        "grade": "classified",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 175.25
+    },
+    {
+        "img_id": "4",
+        "name": "M4A1-S | Dark Water",
+        "max_float": 0.26,
+        "min_float": 0.10,
+        "grade": "restricted",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 64.21
+    },
+    {
+        "img_id": "5",
+        "name": "USP-S | Dark Water",
+        "max_float": 0.26,
+        "min_float": 0.10,
+        "grade": "restricted",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 67.51
+    },
+    {
+        "img_id": "6",
+        "name": "Glock-18 | Dragon Tattoo",
+        "max_float": 0.08,
+        "min_float": 0,
+        "grade": "restricted",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 143.08
+    },
+    {
+        "img_id": "7",
+        "name": "AUG | Wings",
+        "max_float": 0.14,
+        "min_float": 0,
+        "grade": "milspec",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 13.49
+    },
+    {
+        "img_id": "8",
+        "name": "SG 553 | Ultraviolet",
+        "max_float": 0.80,
+        "min_float": 0.06,
+        "grade": "milspec",
+        "pattern": false,
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 11.92
+    },
+    {
+        "img_id": "9",
+        "name": "MP7 | Skulls",
+        "max_float": 0.26,
+        "min_float": 0.10,
+        "grade": "milspec",
+        "pattern": true,
+        "specials": [],
+        "stattrak": true,
+        "souvenir": false,
+        "type": "weapon",
+        "price": 12.27
+    },
+    {
+        "type": "knife",
+        "ids": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65]
+    }
+]

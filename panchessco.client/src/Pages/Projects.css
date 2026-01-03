@@ -1,0 +1,22 @@
+﻿body {
+
+}
+
+.projectContainer{
+
+  padding: 1rem 1rem 1rem 1rem;
+
+  display: flex;
+
+  width: 100%;
+  height: 100%;
+}
+
+.projectContainer iframe {
+  display: flex;
+
+  width: 100%;
+  height: 650px;
+
+  border-radius: 1rem;
+}
